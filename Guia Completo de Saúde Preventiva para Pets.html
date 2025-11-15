@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de Saúde Preventiva para Pets</title>
+    <style>
+        /* Estilos gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            column-gap: 40px;
+        }
+        
+        /* Estilo revista - colunas */
+        .magazine-layout {
+            column-count: 2;
+            column-gap: 40px;
+            column-rule: 1px solid #e0e0e0;
+        }
+        
+        /* Estilos da capa */
+        .cover {
+            background-color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            min-height: 800px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            column-span: all;
+        }
+        
+        .cover::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #006c84, #f7a072);
+        }
+        
+        .pets-illustration {
+            width: 100%;
+            height: 300px;
+            margin: 30px auto;
+            background-color: #e8f4f8;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            background-image: linear-gradient(45deg, #e8f4f8 25%, #d4e9f1 25%, #d4e9f1 50%, #e8f4f8 50%, #e8f4f8 75%, #d4e9f1 75%, #d4e9f1 100%);
+            background-size: 20px 20px;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: #e8f4f8;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #006c84;
+            font-style: italic;
+            border: 2px dashed #b8d8e6;
+        }
+        
+        .pet-symbols {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .symbol {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #f0f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #006c84;
+            font-size: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .title {
+            font-size: 2.8rem;
+            color: #006c84;
+            margin: 20px 0;
+            font-weight: 700;
+            line-height: 1.2;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 600px;
+            font-weight: 500;
+        }
+        
+        .author {
+            font-size: 1.1rem;
+            color: #f7a072;
+            margin-top: 30px;
+            font-weight: 600;
+        }
+        
+        /* Estilos do conteúdo */
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            break-inside: avoid;
+        }
+        
+        h1, h2, h3 {
+            color: #006c84;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 1.8rem;
+            border-bottom: 2px solid #f7a072;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 25px;
+        }
+        
+        h3 {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            color: #f7a072;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            break-inside: avoid;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+        
+        th {
+            background-color: #f0f8ff;
+            color: #006c84;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .highlight {
+            background-color: #fff9f0;
+            border-left: 4px solid #f7a072;
+            padding: 15px;
+            margin: 20px 0;
+            break-inside: avoid;
+        }
+        
+        .callout {
+            background-color: #e8f4f8;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            break-inside: avoid;
+            border-left: 5px solid #006c84;
+        }
+        
+        .image-with-caption {
+            margin: 20px 0;
+            break-inside: avoid;
+        }
+        
+        .image-with-caption .image-placeholder {
+            height: 200px;
+        }
+        
+        .caption {
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+            margin-top: 8px;
+            font-style: italic;
+        }
+        
+        .cta {
+            background-color: #006c84;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 40px 0;
+            column-span: all;
+        }
+        
+        .cta h2 {
+            color: white;
+            border-bottom: none;
+        }
+        
+        .bonus-table {
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            break-inside: avoid;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9rem;
+            column-span: all;
+        }
+        
+        /* Elementos de design de revista */
+        .pull-quote {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: #006c84;
+            border-left: 4px solid #f7a072;
+            padding-left: 20px;
+            margin: 25px 0;
+            line-height: 1.5;
+        }
+        
+        .sidebar {
+            background-color: #f5f9fc;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            break-inside: avoid;
+            border: 1px solid #e0eef5;
+        }
+        
+        .sidebar h3 {
+            color: #006c84;
+            margin-top: 0;
+            border-bottom: 1px solid #e0eef5;
+            padding-bottom: 10px;
+        }
+        
+        .fact-box {
+            background-color: #fff9f0;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 3px solid #f7a072;
+        }
+        
+        /* Estilos responsivos */
+        @media (max-width: 768px) {
+            .magazine-layout {
+                column-count: 1;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .cover {
+                padding: 20px;
+                min-height: 600px;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="magazine-layout">
+        <!-- Capa -->
+        <div class="cover">
+            <div class="title">Guia Completo de Saúde Preventiva para Pets</div>
+            <div class="subtitle">Como manter cães e gatos saudáveis, felizes e protegidos durante toda a vida</div>
+            
+            <div class="pets-illustration">
+                <div class="image-placeholder">
+                    [ILUSTRAÇÃO: Cachorro e gato saudáveis juntos]
+                </div>
+            </div>
+            
+            <div class="pet-symbols">
+                <div class="symbol">❤️</div>
+                <div class="symbol">🩺</div>
+                <div class="symbol">➕</div>
+            </div>
+            
+            <div class="author">Por Petuka Blog</div>
+        </div>
+        
+        <!-- Sumário -->
+        <section id="sumario">
+            <h1>Sumário</h1>
+            <ol>
+                <li><a href="#introducao">Introdução</a></li>
+                <li><a href="#capitulo1">Vacinação Essencial</a></li>
+                <li><a href="#capitulo2">Vermifugação e Controle de Parasitas</a></li>
+                <li><a href="#capitulo3">Exames de Rotina</a></li>
+                <li><a href="#capitulo4">Alimentação Saudável</a></li>
+                <li><a href="#capitulo5">Higiene e Cuidados Diários</a></li>
+                <li><a href="#capitulo6">Saúde Mental e Bem-Estar</a></li>
+                <li><a href="#capitulo7">Sinais de Doença</a></li>
+                <li><a href="#capitulo8">Cuidados Essenciais Para Idosos</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+                <li><a href="#bonus">Bônus - Checklist de Saúde Preventiva</a></li>
+            </ol>
+            
+            <div class="image-with-caption">
+                <div class="image-placeholder">
+                    [IMAGEM: Tutor feliz com seu pet saudável]
+                </div>
+                <div class="caption">A saúde preventiva garante mais anos de alegria ao lado do seu companheiro</div>
+            </div>
+        </section>
+        
+        <!-- Introdução -->
+        <section id="introducao">
+            <h1>Introdução</h1>
+            <p>Quem tem um pet em casa sabe o quanto eles se tornam parte da família. E assim como cuidamos da saúde de nossos entes queridos, a saúde preventiva para nossos animais de estimação é fundamental para garantir que tenham uma vida longa, saudável e feliz ao nosso lado.</p>
+            
+            <div class="image-with-caption">
+                <div class="image-placeholder">
+                    [IMAGEM: Família brincando com seu cão]
+                </div>
+                <div class="caption">Pets são membros da família e merecem cuidados preventivos</div>
+            </div>
+            
+            <p>A saúde preventiva consiste em medidas simples que podemos adotar no dia a dia para evitar problemas mais sérios no futuro. Muitas vezes, intervenções básicas como vacinação, controle de parasitas e exames regulares podem prevenir doenças graves que comprometem a qualidade de vida do seu pet.</p>
+            
+            <div class="pull-quote">
+                "A prevenção é o melhor remédio quando se trata da saúde dos nossos companheiros de quatro patas."
+            </div>
+            
+            <div class="highlight">
+                <p>Neste guia, você vai aprender tudo o que precisa saber sobre:</p>
+                <ul>
+                    <li>Calendários de vacinação para cães e gatos</li>
+                    <li>Como e quando vermifugar seu pet</li>
+                    <li>Importância dos exames de rotina</li>
+                    <li>Alimentação adequada para cada fase da vida</li>
+                    <li>Cuidados diários de higiene</li>
+                    <li>Como manter a saúde mental do seu pet</li>
+                    <li>Reconhecer sinais de alerta de doenças</li>
+                    <li>Cuidados especiais para pets idosos</li>
+                </ul>
+            </div>
+            
+            <p>Nosso objetivo é empoderar você, tutor, com informações claras e práticas para que possa oferecer o melhor cuidado possível ao seu companheiro de quatro patas. Vamos juntos nessa jornada pela saúde do seu pet!</p>
+        </section>
+        
+        <!-- Capítulo 1 - Vacinação Essencial -->
+        <section id="capitulo1">
+            <h1>Capítulo 1 – Vacinação Essencial</h1>
+            <p>A vacinação é uma das medidas mais importantes para proteger a saúde do seu pet. Ela estimula o sistema imunológico a produzir anticorpos contra doenças graves, muitas vezes fatais.</p>
+            
+            <div class="sidebar">
+                <h3>Sabia que?</h3>
+                <p>As vacinas para pets funcionam de forma similar às humanas, preparando o sistema imunológico para combater doenças específicas sem que o animal precise adoecer.</p>
+            </div>
+            
+            <h2>Calendário de Vacinação para Cães</h2>
+            <table>
+                <tr>
+                    <th>Idade</th>
+                    <th>Vacina</th>
+                    <th>Importância</th>
+                </tr>
+                <tr>
+                    <td>6-8 semanas</td>
+                    <td>V8 ou V10 (polivalente)</td>
+                    <td>Protege contra cinomose, parvovirose, hepatite, entre outras</td>
+                </tr>
+                <tr>
+                    <td>10-12 semanas</td>
+                    <td>Reforço V8/V10</td>
+                    <td>Segunda dose para garantir imunidade</td>
+                </tr>
+                <tr>
+                    <td>14-16 semanas</td>
+                    <td>Reforço V8/V10 + Antirrábica</td>
+                    <td>Terceira dose da polivalente e primeira da raiva</td>
+                </tr>
+                <tr>
+                    <td>12 meses</td>
+                    <td>Reforço anual V8/V10 + Antirrábica</td>
+                    <td>Manutenção da imunidade</td>
+                </tr>
+            </table>
+            
+            <div class="image-with-caption">
+                <div class="image-placeholder">
+                    [IMAGEM: Veterinário aplicando vacina em um cão]
+                </div>
+                <div class="caption">A vacinação é essencial desde os primeiros meses de vida</div>
+            </div>
+            
+            <h2>Calendário de Vacinação para Gatos</h2>
+            <table>
+                <tr>
+                    <th>Idade</th>
+                    <th>Vacina</th>
+                    <th>Importância</th>
+                </tr>
+                <tr>
+                    <td>8-9 semanas</td>
+                    <td>V3 ou V4 (polivalente)</td>
+                    <td>Protege contra panleucopenia, calicivirose e rinotraqueíte</td>
+                </tr>
+                <tr>
+                    <td>11-12 semanas</td>
+                    <td>Reforço V3/V4</td>
+                    <td>Segunda dose para garantir imunidade</td>
+                </tr>
+                <tr>
+                    <td>14-16 semanas</td>
+                    <td>Reforço V3/V4 + Antirrábica</td>
+                    <td>Terceira dose da polivalente e primeira da raiva</td>
+                </tr>
+                <tr>
+                    <td>12 meses</td>
+                    <td>Reforço anual V3/V4 + Antirrábica</td>
+                    <td>Manutenção da imunidade</td>
+                </tr>
+            </table>
+            
+            <h2>Vacinas Obrigatórias vs. Opcionais</h2>
+            <p>As vacinas consideradas obrigatórias são as que protegem contra doenças graves e de alta transmissibilidade. No Brasil, apenas a vacina antirrábica é exigida por lei, mas as vacinas polivalentes (V8/V10 para cães e V3/V4/V5 para gatos) são altamente recomendadas por todos os veterinários.</p>
+            
+            <div class="fact-box">
+                <p><strong>Fato importante:</strong> A vacina contra a raiva é obrigatória por lei em todo o território nacional, tanto para cães quanto para gatos.</p>
+            </div>
+            
+            <p>As vacinas opcionais dependem do estilo de vida do animal e da região onde vive. Por exemplo, a vacina contra a leishmaniose é recomendada em áreas endêmicas, e a da gripe canina para cães que frequentam creches ou hotéis.</p>
+            
+            <div class="highlight">
+                <p><strong>Importante:</strong> Sempre consulte um veterinário para determinar o melhor protocolo vacinal para o seu pet, considerando sua idade, saúde, estilo de vida e riscos locais.</p>
+            </div>
+        </section>
+        
+        <!-- Capítulo 2 - Vermifugação e Controle de Parasitas -->
+        <section id="capitulo2">
+            <h1>Capítulo 2 – Vermifugação e Controle de Parasitas</h1>
+            <p>Parasitas internos (vermes) e externos (pulgas, carrapatos e mosquitos) podem causar sérios problemas de saúde aos pets e, em alguns casos, também aos humanos. O controle regular é essencial.</p>
+            
+            <div class="image-with-caption">
+                <div class="image-placeholder">
+                    [IMAGEM: Comparação visual de parasitas comuns em pets]
+                </div>
+                <div class="caption">Conhecer os parasitas ajuda na prevenção eficaz</div>
+            </div>
+            
+            <h2>Quando Aplicar Vermífugo</h2>
+            <p>A vermifugação deve começar ainda na fase de filhote:</p>
+            <ul>
+                <li><strong>Filhotes:</strong> A primeira dose deve ser administrada entre 2-3 semanas de vida, com reforços a cada 2 semanas até completar 12 semanas</li>
+                <li><strong>Adultos:</strong> A cada 3-6 meses, dependendo do risco de exposição</li>
+                <li><strong>Fêmeas gestantes:</strong> Devem ser vermifugadas antes do acasalamento e no final da gestação (consulte seu veterinário)</li>
+            </ul>
+            
+            <div class="callout">
+                <h3>Dica Prática</h3>
+                <p>Mantenha um calendário de vermifugação junto com o de vacinação para não esquecer nenhuma dose importante.</p>
+            </div>
+            
+            <h2>Tipos de Vermes Mais Comuns</h2>
+            <ul>
+                <li><strong>Vermes redondos (lombrigas):</strong> Comuns em filhotes, podem causar diarreia, vômito e barriga inchada</li>
+                <li><strong>Vermes chatos (tênias):</strong> Transmitidos por pulgas, causam irritação anal (o pet arrasta o bumbum no chão)</li>
+                <li><strong>Ancilóstomos:</strong> Podem causar anemia grave, especialmente em filhotes</li>
+                <li><strong>Vermes do coração (dirofilária):</strong> Transmitidos por mosquitos, são graves e podem ser fatais</li>
+            </ul>
+            
+            <h2>Controle de Pulgas, Carrapatos e Mosquitos</h2>
+            <p>Estes parasitas não só causam desconforto como podem transmitir doenças graves:</p>
+            <table>
+                <tr>
+                    <th>Parasita</th>
+                    <th>Doenças Transmitidas</th>
+                    <th>Produtos Recomendados</th>
+                    <th>Frequência</th>
+                </tr>
+                <tr>
+                    <td>Pulgas</td>
+                    <td>Dermatite alérgica, vermes, anemia</td>
+                    <td>Comprimidos, pipetas, coleiras, sprays</td>
+                    <td>Mensal (depende do produto)</td>
+                </tr>
+                <tr>
+                    <td>Carrapatos</td>
+                    <td>Doença do carrapato (erlichiose, babesiose)</td>
+                    <td>Coleiras, pipetas, comprimidos</td>
+                    <td>Mensal a trimestral</td>
+                </tr>
+                <tr>
+                    <td>Mosquitos</td>
+                    <td>Leishmaniose, dirofilariose</td>
+                    <td>Coleiras repelentes, pipetas</td>
+                    <td>Conforme recomendação do produto</td>
+                </tr>
+            </table>
+            
+            <div class="highlight">
+                <p><strong>Dica importante:</strong> Ao tratar seu pet contra parasitas, lembre-se de tratar também o ambiente, pois ovos e larvas podem sobreviver em tapetes, móveis e camas.</p>
+            </div>
+        </section>
+        
+        <!-- Conclusão -->
+        <section id="conclusao">
+            <h1>Conclusão</h1>
+            <p>Chegamos ao final deste guia completo de saúde preventiva para pets, e esperamos que você esteja se sentindo mais preparado e confiante para cuidar do seu companheiro de quatro patas.</p>
+            
+            <div class="image-with-caption">
+                <div class="image-placeholder">
+                    [IMAGEM: Tutor idoso com seu pet idoso, demonstrando carinho]
+                </div>
+                <div class="caption">Cuidados preventivos garantem uma vida longa e feliz juntos</div>
+            </div>
+            
+            <p>A saúde preventiva é um investimento que vale a pena em todos os sentidos: evita sofrimento para o animal, reduz custos com tratamentos de emergência e, o mais importante, garante mais anos de alegria e companheirismo ao seu lado.</p>
+            
+            <div class="pull-quote">
+                "O amor por um pet se manifesta não apenas em carinhos, mas principalmente nos cuidados diários que garantem sua saúde e bem-estar."
+            </div>
+            
+            <p>Lembre-se de que cada pet é único, com suas próprias necessidades e particularidades. As informações deste guia são gerais e não substituem a consulta com um médico veterinário, que conhecerá seu animal pessoalmente e poderá dar orientações específicas.</p>
+            
+            <p>A prevenção é a chave para uma vida longa e saudável. Pequenos cuidados diários, atenção aos sinais de alerta e acompanhamento veterinário regular fazem toda a diferença.</p>
+            
+            <p>Agradecemos por dedicar seu tempo para aprender mais sobre como cuidar do seu pet. Ele certamente agradece por ter um tutor tão dedicado!</p>
+        </section>
+        
+        <!-- Bônus - Checklist de Saúde Preventiva -->
+        <section id="bonus">
+            <h1>Bônus – Checklist de Saúde Preventiva</h1>
+            <p>Para facilitar sua rotina de cuidados com o pet, criamos este checklist que você pode imprimir e usar para acompanhar a saúde do seu companheiro:</p>
+            
+            <div class="bonus-table">
+                <h2>Checklist de Saúde Preventiva - <em>Preencher com o nome do pet:</em> ________________</h2>
+                
+                <table>
+                    <tr>
+                        <th>Cuidado</th>
+                        <th>Jan</th>
+                        <th>Fev</th>
+                        <th>Mar</th>
+                        <th>Abr</th>
+                        <th>Mai</th>
+                        <th>Jun</th>
+                    </tr>
+                    <tr>
+                        <td>Vacinação</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Vermifugação</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Anti-pulgas</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Banho</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Tosa</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Consultas</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+                
+                <table>
+                    <tr>
+                        <th>Cuidado</th>
+                        <th>Jul</th>
+                        <th>Ago</th>
+                        <th>Set</th>
+                        <th>Out</th>
+                        <th>Nov</th>
+                        <th>Dez</th>
+                    </tr>
+                    <tr>
+                        <td>Vacinação</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Vermifugação</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Anti-pulgas</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Banho</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Tosa</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Consultas</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+                
+                <h3>Observações do Tutor</h3>
+                <p style="margin-top: 15px;">________________________________________________________________</p>
+                <p>________________________________________________________________</p>
+                <p>________________________________________________________________</p>
+                <p>________________________________________________________________</p>
+            </div>
+            
+            <p><strong>Como usar este checklist:</strong></p>
+            <ul>
+                <li>Imprima e cole em local visível (como a porta da geladeira)</li>
+                <li>Marque com um "X" ou a data em que cada cuidado foi realizado</li>
+                <li>Use a seção de observações para anotar qualquer alteração no comportamento ou saúde do seu pet</li>
+                <li>Leve o checklist nas consultas veterinárias para discutir com o profissional</li>
+            </ul>
+        </section>
+    </div>
+    
+    <!-- Chamada para Ação Final -->
+    <div class="cta">
+        <h2>Gostou deste guia?</h2>
+        <p>Acompanhe o Petuka Blog para receber dicas semanais sobre saúde, bem-estar e cuidados que realmente fazem diferença na vida do seu pet.</p>
+    </div>
+    
+    <!-- Rodapé -->
+    <div class="footer">
+        <p>© 2023 Petuka Blog - Todos os direitos reservados</p>
+        <p>Este material tem caráter informativo e não substitui a consulta com médico veterinário.</p>
+    </div>
+</body>
+</html>
